@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capítulo Lautaro – Archivo Fotográfico</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--n:#000;--p:#141310;--o:#c9a44c;--b:#fff;--g:#b8b3a6;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--n);color:var(--b);font:17px/1.5 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.1;margin:0 0 .5em}
+header{text-align:center;padding:40px 16px 0;border-top:6px double var(--o)}
+header img{height:90px}
+h1{font-size:clamp(2.4rem,8vw,4.5rem)}
+header p{color:var(--o);font-size:1.2rem;margin:0 0 24px}
+nav{display:flex;justify-content:center;gap:8px;border-bottom:1px solid #c9a44c55;padding:8px;position:sticky;top:0;background:#000;z-index:2}
+main{max-width:1180px;margin:auto;padding:24px 16px 64px;animation:in .4s}
+@keyframes in{from{opacity:0}}
+button,input,select,textarea{font:inherit;color:var(--b);background:var(--p);border:1px solid #c9a44c66;border-radius:3px;padding:10px 14px}
+button{cursor:pointer;transition:.25s}
+button:hover,button.on{border-color:var(--o);color:var(--o)}
+button.oro{background:var(--o);color:#000;font-weight:600}
+button:disabled{opacity:.5;cursor:wait}
+:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+.barra{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.barra input{flex:1 1 220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin-bottom:40px}
+.card{border:1px solid #c9a44c44;background:var(--p);cursor:pointer;text-align:left;padding:8px;color:var(--b)!important}
+.card:hover{transform:translateY(-4px)}
+.card img,.card .vacio{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#222}
+.card h3{font-size:1.45rem;margin:12px 4px 2px}
+.card small{display:block;color:var(--g);margin:0 4px 6px}
+.anio{color:var(--o);font-size:2rem;border-bottom:1px solid #c9a44c55}
+.nada{text-align:center;color:var(--g);padding:60px 16px}
+form{display:grid;gap:12px;max-width:640px}
+label{display:grid;gap:4px;color:var(--g)}
+label.check{display:flex;gap:10px;align-items:center}
+.fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #c9a44c33;padding:10px 0}
+.fila span{flex:1 1 200px}
+.minis{display:flex;flex-wrap:wrap;gap:10px}
+.minis div{display:grid;gap:4px}
+.minis img{width:110px;height:110px;object-fit:cover}
+dialog{background:#000;color:var(--b);border:1px solid var(--o);width:min(1100px,96vw);max-height:94vh;padding:16px}
+dialog[open]{animation:in .3s}
+dialog::backdrop{background:#000e}
+dialog>img{width:100%;max-height:68vh;object-fit:contain}
+.desc{white-space:pre-wrap}
+#aviso{position:fixed;bottom:16px;left:16px;right:16px;margin:auto;max-width:520px;background:var(--o);color:#000;padding:12px;border-radius:3px;z-index:5;text-align:center}
+#aviso:empty{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--n:#050914;--p:#0c1324;--o:#c9a44c;--b:#fbf8ef;--g:#b9bccb;--m:linear-gradient(135deg,#8a6a24,#f4dc94 45%,#b08a35 70%,#e9cd7e)}
+body{background:var(--n)}
+.logo{display:grid;place-items:center;position:relative;border:1px dashed #c9a44c88;color:var(--g);font:12px/1.2 'Source Sans 3',sans-serif;text-align:center;padding:4px;flex:none}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.logo.listo{border:0;color:transparent}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 24px;position:relative;background:radial-gradient(ellipse at 50% 35%,#1b2a4d,#050914 65%,#000)}
+.hero::before,.hero::after{content:"";position:absolute;pointer-events:none;inset:14px;border:1px solid #c9a44c99}
+.hero::after{inset:21px;border-color:#c9a44c44}
+.hero h1,.marca b{letter-spacing:.04em;background:var(--m);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{margin:8px 0;font-size:clamp(2.3rem,9vw,5.5rem)}
+.hero .sub{font:600 clamp(1.2rem,4vw,1.8rem) 'Cormorant Garamond',serif;letter-spacing:.2em;margin:0}
+.hero .frase{max-width:34ch;font:600 1.3rem/1.5 'Cormorant Garamond',serif;color:var(--g);margin:20px auto 28px}
+.medallon{width:clamp(140px,38vw,220px);aspect-ratio:1;border-radius:50%;margin-bottom:12px;outline:1px solid #c9a44c88;outline-offset:10px}
+.medallon.listo{box-shadow:0 0 60px #c9a44c33}
+.adorno{width:min(340px,80%);height:auto;fill:none;stroke:var(--o);stroke-width:1.5;margin:14px auto;display:block}
+button.oro{background:var(--m);border:0;color:#111}
+button.oro:hover{color:#000;filter:brightness(1.12)}
+.hero .oro{padding:14px 30px;letter-spacing:.05em}
+nav{justify-content:space-between;align-items:center;flex-wrap:wrap;background:#050914f2;border-top:3px solid var(--o);border-bottom:3px double #c9a44c99;padding:8px 16px}
+.marca{display:flex;align-items:center;gap:10px;font:700 1.25rem 'Cormorant Garamond',serif}
+.marca .logo{width:46px;height:46px;font-size:8px}
+.menu{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin:auto 0 auto auto}
+.menu button{background:none;border-width:0 0 2px;border-color:transparent;padding:8px 10px}
+.menu button.on,.menu button:hover{border-color:var(--o)}
+main{scroll-margin-top:110px;min-height:70vh}
+h2{color:#efd58f}
+.card{position:relative;border:1px solid var(--o);outline:1px solid #c9a44c44;outline-offset:4px;background:linear-gradient(#111b33,#080d19);transition:.35s}
+.card:hover{box-shadow:0 12px 34px #c9a44c33}
+.card img{transition:filter .35s}.card:hover img{filter:brightness(1.12)}
+.anio{display:flex;align-items:center;gap:16px;border:0}
+.anio::before,.anio::after{content:"";flex:1;height:4px;border-block:1px solid #c9a44c77}
+.nada{border:1px solid #c9a44c55;outline:1px solid #c9a44c33;outline-offset:5px}
+dialog{background:var(--n);border:3px double var(--o)}
+footer{text-align:center;padding:32px 16px 40px;border-top:3px double var(--o);background:#000}
+.logos{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;margin:16px 0}
+.logos .logo{width:96px;height:96px}
+.logos .otro:not(.listo){display:none}
+#telon{position:fixed;inset:0;z-index:9;background:#000;display:grid;place-items:center;pointer-events:none;animation:telon 1.8s forwards}
+#telon span{font:700 2rem 'Cormorant Garamond',serif;color:var(--o);border-block:3px double var(--o);padding:12px 20px}
+@keyframes telon{0%,55%{opacity:1}100%{opacity:0;visibility:hidden}}
+@media(max-width:600px){.marca b{display:none}.menu button{font-size:15px;padding:8px 6px}}
+@media(prefers-reduced-motion:reduce){#telon{display:none}html{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+
+:root{--n:#1c0509;--p:#2e0a11;--o:#c5a059;--g:#e0ccb4;--b:#fdf6e8}
+.hero{gap:0;padding:64px clamp(34px,9vw,130px);overflow:hidden;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='r'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23r)' opacity='.18'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 38%,#b0152f99,transparent 60%),repeating-linear-gradient(90deg,#3d0711 0,#6e0d1f 45px,#3d0711 90px);box-shadow:inset 0 0 140px 30px #000c}
+.hero::before{border:3px double var(--o);inset:10px}.hero::after{inset:19px;border-color:#c5a05966}
+.hero>*{position:relative;z-index:1}
+.hero .esq{position:absolute;width:clamp(90px,22vw,230px);height:auto;fill:none;stroke:var(--o);stroke-width:1.8;z-index:0}
+.e1{top:12px;left:12px}.e2{top:12px;right:12px;transform:scaleX(-1)}.e3{bottom:12px;left:12px;transform:scaleY(-1)}.e4{bottom:12px;right:12px;transform:scale(-1)}
+.esq path,.divisor path{stroke-dasharray:1;stroke-dashoffset:1;animation:trazo 3s .6s ease forwards}
+@keyframes trazo{to{stroke-dashoffset:0}}
+.hero .columna{position:absolute;top:16%;bottom:16%;width:34px;z-index:0;background:linear-gradient(90deg,#0008,transparent 30%,#fff3 50%,#0008),repeating-linear-gradient(90deg,#8a6a2e 0 3px,#d9bc77 5px,#6d5120 8px)}
+.columna::before,.columna::after{content:"";position:absolute;left:-9px;right:-9px;height:22px;background:repeating-linear-gradient(#e5cb8a 0 3px,#765923 6px)}
+.columna::before{top:-22px;border-radius:12px 12px 0 0}.columna::after{bottom:-22px}
+.izq{left:40px}.der{right:40px}
+.hero .logo{background:radial-gradient(#4a0c17,#150306);border:6px ridge var(--o);outline:1px solid var(--o);outline-offset:6px;box-shadow:0 0 0 3px #000,0 12px 40px #000b;color:var(--g);animation:entra 1.8s .3s both}
+.hero .logo img{inset:10px;width:calc(100% - 20px);height:calc(100% - 20px)}
+.hero .emblema{width:90px;height:90px;margin-bottom:26px}
+.hero .escudo{width:clamp(170px,48vw,250px);aspect-ratio:1;margin-bottom:26px}
+.hero .escudo.listo{animation:entra 1.8s .3s both,luz 6s 2.1s ease-in-out infinite}
+@keyframes entra{from{opacity:0;transform:translateY(14px) scale(.96)}}
+@keyframes luz{50%{box-shadow:0 0 0 3px #000,0 0 55px #e8c87466}}
+.hero h1{font:700 clamp(1.7rem,6.5vw,4.3rem)/1.15 'Cinzel Decorative','Cinzel',serif;background:none;color:#edd390;text-shadow:0 2px 0 #5c3f10,0 4px 14px #000}
+.hero h1 span{display:block;font:700 .65em 'Cinzel',serif;letter-spacing:.14em;margin-top:8px}
+.hero .sub{font:600 clamp(1rem,3.8vw,1.5rem) 'Cinzel',serif;color:var(--b);border-block:1px solid var(--o);padding:6px 12px}
+.hero .frase{color:#f6e8d2;font-size:1.35rem;margin:6px auto 26px;text-shadow:0 1px 6px #000}
+.divisor{width:min(340px,100%);height:auto;fill:none;stroke:var(--o);stroke-width:1.5;margin:14px 0}
+.hero .oro{font:700 1rem 'Cinzel',serif;border:3px double #3b0810;outline:2px solid var(--o);outline-offset:4px;border-radius:0;padding:14px 24px;box-shadow:0 8px 28px #000a}
+h2,.marca b,.card h3,.anio{font-family:'Cinzel',serif}
+.card h3{font-size:1.15rem}
+.menu button{font-family:'Cinzel',serif}
+nav{background:#2a0710f7}
+.marca b{background:none;color:#edd390}
+main{background:var(--n)}
+.card{background:linear-gradient(#3a0d16,#230609);border:4px ridge var(--o)}
+footer{background:linear-gradient(#3d0711,#140305)}
+#telon{background:radial-gradient(#6e0d1f,#1c0509 75%)}
+#telon span{font-family:'Cinzel',serif;text-align:center}
+#telon.entrando{animation:paso 1.1s ease both}
+@keyframes paso{0%,100%{opacity:0;visibility:visible}45%,60%{opacity:1}}
+@media(max-width:700px){.hero .columna{display:none}}
+@media(prefers-reduced-motion:reduce){.esq path,.divisor path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div id="telon" aria-hidden="true"><span>Capítulo Lautaro</span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="filigrana" viewBox="0 0 200 200">
+<path pathLength="1" d="M8 190V8H190M18 150V18H150M18 18C70 25 95 55 90 80S55 98 55 75S75 62 76 74M18 18C25 70 55 95 80 90M90 30C115 8 145 18 150 40S125 58 122 42S135 33 138 40M30 90C8 115 18 145 40 150S58 125 42 122S33 135 40 138M90 30C75 40 70 30 60 24M30 90C40 75 30 70 24 60M18 18L48 48"/>
+<circle cx="52" cy="52" r="6"/><path pathLength="1" d="M52 40C60 30 68 44 60 52C70 60 56 68 52 60C44 70 36 56 44 52C34 44 48 36 52 40"/></symbol></svg>
+<header class="hero">
+  <svg class="esq e1" viewBox="0 0 200 200" aria-hidden="true"><use href="#filigrana"/></svg><svg class="esq e2" viewBox="0 0 200 200" aria-hidden="true"><use href="#filigrana"/></svg><svg class="esq e3" viewBox="0 0 200 200" aria-hidden="true"><use href="#filigrana"/></svg><svg class="esq e4" viewBox="0 0 200 200" aria-hidden="true"><use href="#filigrana"/></svg><i class="columna izq" aria-hidden="true"></i><i class="columna der" aria-hidden="true"></i>
+  <div class="logo emblema">Emblema DeMolay<img src="logos/demolay.png" alt="Emblema DeMolay" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div>
+  <div class="logo escudo">Escudo del Capítulo Lautaro<img src="logos/lautaro.png" alt="Escudo del Capítulo Lautaro" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div>
+  <h1>CAPÍTULO LAUTARO<span>ORDEN DEMOLAY</span></h1>
+  <p class="sub">ARCHIVO HISTÓRICO</p>
+  <svg class="divisor" viewBox="0 0 300 40" aria-hidden="true"><path pathLength="1" d="M150 20C130 0 105 8 112 20S135 28 128 18M150 20C170 0 195 8 188 20S165 28 172 18M150 20C130 40 105 32 112 24M150 20C170 40 195 32 188 24M105 20C75 8 45 32 5 20M195 20C225 8 255 32 295 20M150 8L158 20L150 32L142 20Z"/></svg>
+  <p class="frase">Un legado de fraternidad, honor y servicio. Un lugar donde cada recuerdo conserva nuestra historia.</p>
+  <button class="oro" id="explorar">INGRESAR AL ARCHIVO</button>
+</header>
+<nav aria-label="Principal">
+  <div class="marca"><div class="logo ">Capítulo<img src="logos/lautaro.png" alt="Capítulo" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div><div class="logo ">DeMolay<img src="logos/demolay.png" alt="DeMolay" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div><b>Capítulo Lautaro</b></div>
+  <div class="menu">
+    <button data-v="galeria">Galería</button>
+    <button data-v="albumes">Álbumes</button>
+    <button data-v="admin">Administración</button>
+  </div>
+</nav>
+<main id="app"><p class="nada">Cargando el archivo…</p></main>
+<footer>
+  <svg class="adorno" viewBox="0 0 340 40" aria-hidden="true"><path d="M0 30H130M210 30H340M145 30L140 10L158 20L170 4L182 20L200 10L195 30ZM145 36H195"/></svg>
+  <div class="logos"><div class="logo ">Logo del Capítulo Lautaro<img src="logos/lautaro.png" alt="Logo del Capítulo Lautaro" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div><div class="logo ">Logo de DeMolay<img src="logos/demolay.png" alt="Logo de DeMolay" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div><div class="logo ">Escudo institucional<img src="logos/escudo.png" alt="Escudo institucional" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div><div class="logo otro">Emblema<img src="logos/otro-1.png" alt="Emblema" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div><div class="logo otro">Emblema<img src="logos/otro-2.png" alt="Emblema" onload="this.parentElement.classList.add('listo')" onerror="this.remove()"></div></div>
+  <h2>Capítulo Lautaro</h2><p>Archivo Fotográfico</p>
+  <svg class="adorno" viewBox="0 0 340 30" aria-hidden="true"><path d="M0 15H110M230 15H340M122 15L134 10V20ZM134 10H200V20H134M200 3V27M200 11H216V19H200M216 15a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/></svg>
+</footer>
+<dialog id="visor"></dialog>
+<div id="aviso" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// ===== CONFIGURACIÓN: pegue aquí los datos de su proyecto Supabase =====
+const SUPABASE_URL = 'https://wrmmbqvodkkjtlhxhllb.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_fReHg_q32J2dhlwX87KzcA_W8ydFORU'; // publishable o anon. NUNCA la secreta.
+// =======================================================================
+
+const $ = s => document.querySelector(s);
+const app = $('#app'), visor = $('#visor');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+let db, pubs = [], cats = [], albs = [], esAdmin = false, sesion = null;
+let vista = 'galeria', tab = 'pubs', filtro = {q:'', cat:'', alb:'', orden:'desc'};
+
+function aviso(t){ $('#aviso').textContent = t; clearTimeout(aviso.t); aviso.t = setTimeout(() => $('#aviso').textContent = '', 6000); }
+async function ok(consulta){ const {data, error} = await consulta; if(error) throw error; return data; }
+const url = p => db.storage.from('fotos').getPublicUrl(p).data.publicUrl;
+const fecha = f => f ? new Date(f + 'T12:00').toLocaleDateString('es', {day:'numeric', month:'long', year:'numeric'}) : 'Sin fecha';
+const nombre = (lista, id) => lista.find(x => x.id === id)?.nombre || '';
+const opciones = (lista, sel, vacio) => `<option value="">${vacio}</option>` + lista.map(x => `<option value="${x.id}" ${x.id === sel ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('');
+
+async function cargar(){
+  cats = await ok(db.from('categorias').select('*').order('nombre'));
+  albs = await ok(db.from('albumes').select('*').order('nombre'));
+  const todo = [];
+  for(let i = 0;; i += 500){
+    const lote = await ok(db.from('publicaciones').select('*, fotos(*)').order('creado').order('id').range(i, i + 499));
+    todo.push(...lote);
+    if(lote.length < 500) break;
+  }
+  todo.forEach(p => p.fotos.sort((a,b) => a.orden - b.orden));
+  pubs = todo;
+}
+
+function ordenadas(){
+  const q = filtro.q.toLowerCase(), dir = filtro.orden === 'desc' ? -1 : 1;
+  return pubs.filter(p =>
+      (!filtro.cat || p.categoria_id === filtro.cat) &&
+      (!filtro.alb || p.album_id === filtro.alb) &&
+      [p.titulo, p.descripcion, fecha(p.fecha), nombre(cats, p.categoria_id), nombre(albs, p.album_id)].join(' ').toLowerCase().includes(q))
+    .sort((a,b) => !a.fecha - !b.fecha || dir * (a.fecha || '').localeCompare(b.fecha || ''));
+}
+
+const tarjeta = (attr, foto, titulo, detalle) => `<button class="card" ${attr}>
+  ${foto ? `<img loading="lazy" src="${url(foto.miniatura)}" alt="${esc(titulo)}">` : '<div class="vacio"></div>'}
+  <h3>${esc(titulo)}</h3><small>${esc(detalle)}</small></button>`;
+
+function pintarLista(){
+  const grupos = {};
+  const lista = ordenadas();
+  lista.forEach(p => (grupos[p.fecha ? 'a' + p.fecha.slice(0,4) : 'sin'] ||= []).push(p));
+  const claves = [...new Set(lista.map(p => p.fecha ? 'a' + p.fecha.slice(0,4) : 'sin'))];
+  $('#lista').innerHTML = claves.map(k => `<h2 class="anio">${k === 'sin' ? 'Sin fecha' : k.slice(1)}</h2><div class="grid">${
+    grupos[k].map(p => tarjeta(`data-ver="${p.id}"`, p.fotos[0], p.titulo,
+      `${fecha(p.fecha)}${nombre(cats,p.categoria_id) ? ', ' + nombre(cats,p.categoria_id) : ''} (${p.fotos.length} foto${p.fotos.length === 1 ? '' : 's'})`)).join('')}</div>`).join('')
+    || `<p class="nada">${pubs.length ? 'No hay resultados. Pruebe con otra búsqueda o categoría.' : 'El archivo todavía está vacío. Las fotografías aparecerán aquí cuando se publiquen.'}</p>`;
+}
+
+function render(){
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === vista));
+  if(vista === 'admin') return admin();
+  if(vista === 'albumes'){
+    app.innerHTML = albs.length ? `<div class="grid">${albs.map(a => {
+      const dentro = pubs.filter(p => p.album_id === a.id);
+      return tarjeta(`data-alb="${a.id}"`, dentro.find(p => p.fotos.length)?.fotos[0], a.nombre, a.descripcion || `${dentro.length} publicaciones`);
+    }).join('')}</div>` : '<p class="nada">Todavía no hay álbumes.</p>';
+    return;
+  }
+  app.innerHTML = `${filtro.alb ? `<h2>${esc(nombre(albs, filtro.alb))}</h2>` : ''}
+    <div class="barra">
+      <input id="q" type="search" placeholder="Buscar en el archivo" aria-label="Buscar" value="${esc(filtro.q)}">
+      <select id="fcat" aria-label="Categoría">${opciones(cats, filtro.cat, 'Todas las categorías')}</select>
+      <select id="ford" aria-label="Orden"><option value="desc">Más recientes primero</option><option value="asc">Más antiguas primero</option></select>
+    </div><div id="lista"></div>`;
+  $('#ford').value = filtro.orden;
+  $('#q').oninput = e => { filtro.q = e.target.value; pintarLista(); };
+  $('#fcat').onchange = e => { filtro.cat = e.target.value; pintarLista(); };
+  $('#ford').onchange = e => { filtro.orden = e.target.value; pintarLista(); };
+  pintarLista();
+}
+
+function ver(p, i = 0){
+  const n = p.fotos.length, f = p.fotos[i];
+  visor.innerHTML = `<div class="fila"><span>${n ? `${i+1} de ${n}` : ''}</span>
+    ${n > 1 ? '<button id="ant">Anterior</button><button id="sig">Siguiente</button>' : ''}<button id="cerrar">Cerrar</button></div>
+    ${f ? `<img src="${url(f.imagen)}" alt="${esc(p.titulo)}">` : ''}
+    <h2>${esc(p.titulo)}</h2>
+    <p>${fecha(p.fecha)}<br>${esc([nombre(cats,p.categoria_id), nombre(albs,p.album_id)].filter(Boolean).join(', '))}</p>
+    <p class="desc">${esc(p.descripcion)}</p>
+    ${f?.original ? `<a style="color:var(--o)" href="${url(f.original)}" target="_blank" rel="noopener">Abrir archivo original</a>` : ''}`;
+  const ir = d => ver(p, (i + d + n) % n);
+  $('#cerrar').onclick = () => visor.close();
+  if(n > 1){ $('#ant').onclick = () => ir(-1); $('#sig').onclick = () => ir(1); }
+  visor.onkeydown = e => { if(n > 1 && e.key === 'ArrowLeft') ir(-1); if(n > 1 && e.key === 'ArrowRight') ir(1); };
+  if(!visor.open) visor.showModal();
+}
+
+/* ---------- Imágenes ---------- */
+async function reducir(archivo, max){
+  const img = await createImageBitmap(archivo, {imageOrientation:'from-image'});
+  const k = Math.min(1, max / Math.max(img.width, img.height));
+  const c = document.createElement('canvas');
+  c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  const x = c.getContext('2d');
+  x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+  x.drawImage(img, 0, 0, c.width, c.height);
+  img.close();
+  return new Promise((si, no) => c.toBlob(b => b ? si(b) : no(new Error('No se pudo procesar la imagen')), 'image/jpeg', .84));
+}
+async function subir(archivo, pubId, orden, conOriginal){
+  const base = `${pubId}/${crypto.randomUUID()}`;
+  const fila = {publicacion_id:pubId, orden, imagen:`${base}.jpg`, miniatura:`${base}-m.jpg`, original:null};
+  const bucket = db.storage.from('fotos'), tipo = {contentType:'image/jpeg', cacheControl:'31536000'};
+  const grande = await reducir(archivo, 2000), chica = await reducir(archivo, 600);
+  try{
+    await ok(bucket.upload(fila.imagen, grande, tipo));
+    await ok(bucket.upload(fila.miniatura, chica, tipo));
+    if(conOriginal){
+      fila.original = `${base}-original.${(archivo.name.split('.').pop() || 'jpg').toLowerCase()}`;
+      await ok(bucket.upload(fila.original, archivo));
+    }
+    await ok(db.from('fotos').insert(fila));
+  }catch(e){ await borrarArchivos([fila]); throw e; }
+}
+async function borrarArchivos(fotos){
+  const rutas = fotos.flatMap(f => [f.imagen, f.miniatura, f.original]).filter(Boolean);
+  if(rutas.length) await ok(db.storage.from('fotos').remove(rutas));
+}
+
+/* ---------- Administración ---------- */
+function admin(){
+  if(!sesion){
+    app.innerHTML = `<form id="login"><h2>Acceso de administrador</h2>
+      <label>Correo<input name="email" type="email" required autocomplete="username"></label>
+      <label>Contraseña<input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="oro">Ingresar</button></form>`;
+    $('#login').onsubmit = e => { e.preventDefault(); accion(e.submitter, async () => {
+      await ok(db.auth.signInWithPassword(Object.fromEntries(new FormData(e.target))));
+      await revisarSesion();
+    }); };
+    return;
+  }
+  if(!esAdmin){
+    app.innerHTML = '<p class="nada">Esta cuenta no tiene permiso de administrador.<br><button id="salir">Cerrar sesión</button></p>';
+  } else {
+    const tabs = {pubs:'Publicaciones', categorias:'Categorías', albumes:'Álbumes'};
+    app.innerHTML = `<div class="barra">${Object.entries(tabs).map(([k,v]) => `<button data-tab="${k}" class="${k === tab ? 'on' : ''}">${v}</button>`).join('')}<button id="salir">Cerrar sesión</button></div><div id="panel"></div>`;
+    tab === 'pubs' ? listaAdmin() : listaNombres(tab);
+  }
+  $('#salir').onclick = async () => { await db.auth.signOut(); sesion = null; esAdmin = false; render(); };
+}
+
+function listaAdmin(){
+  $('#panel').innerHTML = `<button class="oro" id="nueva">Nueva publicación</button>
+    <div class="barra" style="margin:12px 0 0"><input id="bq" type="search" placeholder="Buscar publicación"></div>
+    ${[...pubs].reverse().map(p => `<div class="fila" data-t="${esc((p.titulo+' '+fecha(p.fecha)).toLowerCase())}"><span>${esc(p.titulo)}<br><small>${fecha(p.fecha)}, ${p.fotos.length} foto(s)</small></span>
+      <button data-editar="${p.id}">Editar</button><button data-borrar="${p.id}">Eliminar</button></div>`).join('') || '<p class="nada">Aún no hay publicaciones.</p>'}`;
+  $('#nueva').onclick = () => editor();
+  $('#bq').oninput = e => document.querySelectorAll('[data-t]').forEach(f => f.hidden = !f.dataset.t.includes(e.target.value.toLowerCase()));
+}
+
+function editor(p){
+  $('#panel').innerHTML = `<form id="ed"><h2>${p ? 'Editar' : 'Nueva'} publicación</h2>
+    <label>Título<input name="titulo" required value="${esc(p?.titulo)}"></label>
+    <label>Descripción<textarea name="descripcion" rows="4">${esc(p?.descripcion)}</textarea></label>
+    <label>Fecha (opcional)<input name="fecha" type="date" value="${p?.fecha || ''}"></label>
+    <label>Categoría<select name="categoria_id">${opciones(cats, p?.categoria_id, 'Sin categoría')}</select></label>
+    <label>Álbum<select name="album_id">${opciones(albs, p?.album_id, 'Sin álbum')}</select></label>
+    <div class="minis">${(p?.fotos || []).map(f => `<div><img src="${url(f.miniatura)}" alt=""><button type="button" data-quitar="${f.id}">Quitar</button></div>`).join('')}</div>
+    <label>Agregar fotografías<input name="archivos" type="file" accept="image/*" multiple ${p ? '' : 'required'}></label>
+    <label class="check"><input name="orig" type="checkbox">Guardar también los originales (ocupa más espacio)</label>
+    <button class="oro">${p ? 'Guardar cambios' : 'Publicar'}</button><button type="button" id="volver">Volver</button></form>`;
+  $('#volver').onclick = render;
+  $('#ed').onsubmit = e => { e.preventDefault(); const f = e.target; accion(e.submitter, async () => {
+    const d = new FormData(f);
+    const datos = Object.fromEntries(['titulo','descripcion','fecha','categoria_id','album_id'].map(k => [k, d.get(k).trim() || null]));
+    datos.descripcion ||= '';
+    if(!datos.titulo) throw new Error('Escriba un título');
+    const guardada = await ok((p ? db.from('publicaciones').update(datos).eq('id', p.id) : db.from('publicaciones').insert(datos)).select().single());
+    const archivos = [...f.archivos.files], inicio = Math.max(0, ...(p?.fotos || []).map(x => x.orden + 1));
+    const fallos = [];
+    for(const [i, a] of archivos.entries()){
+      aviso(`Subiendo ${i+1} de ${archivos.length}…`);
+      try{ await subir(a, guardada.id, inicio + i, f.orig.checked); }catch(err){ fallos.push(`${a.name}: ${err.message}`); }
+    }
+    await cargar(); render();
+    aviso(fallos.length ? 'Guardado, pero fallaron: ' + fallos.join('; ') : 'Publicación guardada');
+  }); };
+  document.querySelectorAll('[data-quitar]').forEach(b => b.onclick = () => {
+    if(!confirm('¿Quitar esta fotografía definitivamente?')) return;
+    accion(b, async () => {
+      const foto = p.fotos.find(x => x.id === b.dataset.quitar);
+      await ok(db.from('fotos').delete().eq('id', foto.id));
+      p.fotos = p.fotos.filter(x => x !== foto);
+      b.parentElement.remove();
+      await borrarArchivos([foto]);
+    });
+  });
+}
+
+function listaNombres(tabla){
+  const lista = tabla === 'categorias' ? cats : albs, esAlbum = tabla === 'albumes';
+  $('#panel').innerHTML = `<form id="alta"><input name="nombre" required placeholder="Nombre ${esAlbum ? 'del álbum' : 'de la categoría'}">
+    ${esAlbum ? '<input name="descripcion" placeholder="Descripción (opcional)">' : ''}<button class="oro">Crear</button></form>
+    ${lista.map(x => `<div class="fila"><span>${esc(x.nombre)}</span><button data-ren="${x.id}">Editar</button><button data-del="${x.id}">Eliminar</button></div>`).join('')}`;
+  const hecho = async () => { await cargar(); render(); };
+  $('#alta').onsubmit = e => { e.preventDefault(); accion(e.submitter, async () => {
+    await ok(db.from(tabla).insert(Object.fromEntries(new FormData(e.target)))); await hecho();
+  }); };
+  document.querySelectorAll('[data-ren]').forEach(b => b.onclick = () => {
+    const x = lista.find(y => y.id === b.dataset.ren);
+    const n = prompt('Nombre', x.nombre)?.trim();
+    if(!n) return;
+    const cambio = {nombre:n};
+    if(esAlbum){ const d = prompt('Descripción', x.descripcion || ''); if(d !== null) cambio.descripcion = d; }
+    accion(b, async () => { await ok(db.from(tabla).update(cambio).eq('id', x.id)); await hecho(); });
+  });
+  document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
+    if(confirm('¿Eliminar? Las publicaciones y fotografías se conservan.'))
+      accion(b, async () => { await ok(db.from(tabla).delete().eq('id', b.dataset.del)); filtro.cat = filtro.alb = ''; await hecho(); });
+  });
+}
+
+async function accion(boton, fn){
+  boton.disabled = true;
+  try{ await fn(); }catch(e){ aviso('No se pudo completar: ' + e.message); }
+  boton.disabled = false;
+}
+async function revisarSesion(){
+  sesion = (await db.auth.getSession()).data.session;
+  esAdmin = sesion ? await ok(db.rpc('es_admin')) : false;
+  render();
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if(!b || !db) return;
+  const d = b.dataset;
+  if(d.v){ vista = d.v; filtro.alb = ''; render(); }
+  if(d.ver) ver(pubs.find(p => p.id === d.ver));
+  if(d.alb){ vista = 'galeria'; filtro = {...filtro, q:'', cat:'', alb:d.alb}; render(); }
+  if(d.tab){ tab = d.tab; render(); }
+  if(d.editar) editor(pubs.find(p => p.id === d.editar));
+  if(d.borrar && confirm('¿Eliminar la publicación y todas sus fotografías? No se puede deshacer.')) accion(b, async () => {
+    const p = pubs.find(x => x.id === d.borrar);
+    await ok(db.from('publicaciones').delete().eq('id', p.id));
+    await borrarArchivos(p.fotos);
+    await cargar(); render(); aviso('Publicación eliminada');
+  });
+});
+
+const irA = () => app.scrollIntoView();
+$('#explorar').onclick = () => {
+  const t = $('#telon'), quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  t.classList.remove('entrando'); void t.offsetWidth; t.classList.add('entrando');
+  setTimeout(() => { if(db){ vista = 'galeria'; filtro.alb = ''; render(); } app.scrollIntoView({behavior:'instant'}); }, quieto ? 0 : 550);
+};
+$('.menu').addEventListener('click', () => setTimeout(irA));
+
+(async () => {
+  if(SUPABASE_URL.startsWith('PEGAR') || !window.supabase){
+    app.innerHTML = '<p class="nada">Falta conectar el archivo con Supabase. Siga los pasos del documento LEEME.</p>';
+    return;
+  }
+  try{
+    db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+    await cargar();
+    await revisarSesion();
+  }catch(e){ app.innerHTML = `<p class="nada">No se pudo cargar el archivo. Recargue la página.<br>${esc(e.message)}</p>`; }
+})();
+</script>
+</body>
+</html>
